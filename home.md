@@ -2,7 +2,7 @@
 title: Home
 description: Introduction
 published: true
-date: 2026-11-24T03:44:23.741Z
+date: 2026-12-20T19:57:37.835Z
 tags: 
 editor: markdown
 dateCreated: 2025-10-03T22:58:05.036Z
@@ -80,7 +80,7 @@ Make sure you configure a VPN
 ---
 
 ## 💬 Connect
-<img src="/images/discord.png" width="25" style="vertical-align:middle;margin-right:4px"> [SlingBuilt Community on Discord](https://www.slingbuilt.com/discord)
+<img src="/images/discord.png" width="25" style="vertical-align:middle;margin-right:4px"> [SFL Services LLC Community on Discord](https://discord.gg/QYgw53q43Y)
 <img src="/images/patreon-light.png" width="25" style="vertical-align:middle;margin-right:4px"> [Support SlingBuilt on Patreon](https://www.slingbuilt.com/patreon)
 <img src="/images/youtube.png" width="25" style="vertical-align:middle;margin-right:4px"> [SlingBuilt on YouTube](https://www.slingbuilt.com/youtube)
 <img src="/images/github-light.png" width="25" style="vertical-align:middle;margin-right:4px"> [GitHub](https://github.com/SFLServicesLLC) Report issues/suggest edits
@@ -88,10 +88,10 @@ Make sure you configure a VPN
 ---
 
 ## 📢 Announcments
-Please use [SlingBuilt Community on Discord](https://www.slingbuilt.com/discord).
+Please use [SFL Services LLC Community on Discord](https://discord.gg/QYgw53q43Y).
 
 <img src="/images/discord.png" width="25" style="vertical-align:middle;margin-right:4px"> **Technical Questions**  
-For complex issues, [SlingBuilt Community on Discord](https://www.slingbuilt.com/discord) provides faster responses.
+For complex issues, [SFL Services LLC Community on Discord](https://discord.gg/QYgw53q43Y) provides faster responses.
 
 > 📱 **Mobile Users**  
 > Tap the blue ☰ icon (bottom-left) to navigate.
